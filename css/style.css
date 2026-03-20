@@ -1,0 +1,30 @@
+img {
+ height: max-content;
+ border: 40px;
+ border-color: peru;
+display: flexbox;
+width: max-content;
+align-items: center;
+
+}
+h3 {
+ display: flex;
+ justify-content: center;
+}
+button{
+    background-color: brown;
+    display: flex
+   
+}
+p {
+    color: coral;
+    display: flexbox;
+    justify-content: center;
+    border: 20px;
+    width: 20px;
+}
+body{
+    justify-content: center;
+    padding: 10px;
+}
+
